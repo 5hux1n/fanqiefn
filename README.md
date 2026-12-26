@@ -1,10 +1,22 @@
 # 番茄净化
 
-[官网](https://fanqie.goforit.si/) · [插件源](https://apt.mjh.im) · [正式版 3.5.0](https://github.com/5hux1n/fanqiefn/releases/tag/v3.5.0)
+[官网](https://fanqie.weiaifadian.com/) · [插件源](https://apt.mjh.im) · [正式版 3.6.1](https://github.com/5hux1n/fanqiefn/releases/tag/v3.6.1)
 
 iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净化、通知/小组件伪装、会员状态伪装，并在原生设置菜单加入“番茄净化”二级菜单入口。
 
-## 3.5.0
+## 3.6.1
+
+- 适配番茄小说 7.5.1。
+- 新增逐项隐藏短剧播放页右侧按钮和头像的功能。
+- 新增逐项隐藏「我的」快捷入口的功能。
+- 新增隐藏章末「书友都在聊」弹窗的选项。
+- 新增隐藏福利小组件添加提醒的选项。
+- 修复打开侧栏时液态玻璃底栏出现深色遮罩的问题。
+- 新增插件语言选择功能。
+- 优化液态玻璃底栏在深浅色切换时的显示。
+- 移除自动领取福利和静默执行福利任务的功能。
+
+## 历史版本 3.5.0
 
 - 新增底部导航玻璃效果（iOS 26+）
 - 新增底部导航玻璃参数调节（iOS 26+）
@@ -81,7 +93,6 @@ iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净�
 
 - 插件总开关：位于二级菜单第一行，默认开启；关闭后暂停所有功能及启动页覆盖，保留各分项选择和设置入口。
 
-- 启动后自动领福利、福利任务静默执行：默认开启，位于“增强类”；关闭后立即回到原生行为。
 - 原有九项净化/伪装功能。
 - 章末作者的话、本章讨论、圈子按钮、送礼物、最新章节三个按钮：各自独立，首次默认关闭；开启后隐藏。
 - 底部福利导航、我的页面福利卡片：默认关闭，开启后隐藏福利导航或整张金币/余额/提现卡片；保留下方圈子及其他模块。
@@ -109,14 +120,14 @@ iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净�
 
 ### 方式一：下载预编译包
 
-在 Sileo / Irisin 添加 `https://apt.mjh.im`，搜索“番茄净化”；或从 [官网](https://fanqie.goforit.si/#download) 选择适合的方案。
+在 Sileo / Irisin 添加 `https://apt.mjh.im`，搜索“番茄净化”；或从 [官网](https://fanqie.weiaifadian.com/#download) 选择适合的方案。
 
-当前正式版本为 3.5.0，提供混淆安装包。
+当前正式版本为 3.6.1，提供混淆安装包。
 
 | 方案 | 安装包 | 安装布局 |
 |---|---|---|
-| Rootless | `fanqiefn_3.5.0_arm64.deb` | `/var/jb/Library/MobileSubstrate/DynamicLibraries` |
-| RootHide | `fanqiefn_3.5.0_arm64e.deb` | `/Library/MobileSubstrate/DynamicLibraries` |
+| Rootless | `fanqiefn_3.6.1_arm64.deb` | `/var/jb/Library/MobileSubstrate/DynamicLibraries` |
+| RootHide | `fanqiefn_3.6.1_arm64e.deb` | `/Library/MobileSubstrate/DynamicLibraries` |
 
 两种包均含 arm64 与 arm64e 切片；RootHide 原生构建，不能仅改 Rootless 包的 Architecture。本轮仅交付两个 DEB。
 
@@ -126,7 +137,7 @@ iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净�
 dpkg -i fanqiefn_*.deb
 ```
 
-## 直接下载 v3.5.0
+## 直接下载 v3.6.1
 
-- [Rootless · arm64](https://github.com/5hux1n/fanqiefn/releases/download/v3.5.0/fanqiefn_3.5.0_arm64.deb)
-- [RootHide · arm64e](https://github.com/5hux1n/fanqiefn/releases/download/v3.5.0/fanqiefn_3.5.0_arm64e.deb)
+- [Rootless · arm64](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.1/fanqiefn_3.6.1_arm64.deb)
+- [RootHide · arm64e](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.1/fanqiefn_3.6.1_arm64e.deb)
