@@ -1,10 +1,14 @@
 # 番茄净化
 
-[官网](https://fanqie.weiaifadian.com/) · [插件源](https://apt.mjh.im) · [正式版 3.6.1](https://github.com/5hux1n/fanqiefn/releases/tag/v3.6.1)
+[官网](https://fanqie.weiaifadian.com/) · [插件源](https://apt.mjh.im) · [正式版 3.6.2](https://github.com/5hux1n/fanqiefn/releases/tag/v3.6.2)
 
-iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净化、通知/小组件伪装、会员状态伪装，并在原生设置菜单加入“番茄净化”二级菜单入口。
+iOS 越狱插件，为番茄小说提供广告与界面净化、通知/小组件伪装、会员状态伪装，并在原生设置菜单加入“番茄净化”二级菜单入口。
 
-## 3.6.1
+## 3.6.2
+
+- 支持多开
+
+## 历史版本 3.6.1
 
 - 适配番茄小说 7.5.1。
 - 新增逐项隐藏短剧播放页右侧按钮和头像的功能。
@@ -122,12 +126,12 @@ iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净�
 
 在 Sileo / Irisin 添加 `https://apt.mjh.im`，搜索“番茄净化”；或从 [官网](https://fanqie.weiaifadian.com/#download) 选择适合的方案。
 
-当前正式版本为 3.6.1，提供混淆安装包。
+当前正式版本为 3.6.2，提供混淆安装包。多开分身需保留原进程名 `Reading`。
 
 | 方案 | 安装包 | 安装布局 |
 |---|---|---|
-| Rootless | `fanqiefn_3.6.1_arm64.deb` | `/var/jb/Library/MobileSubstrate/DynamicLibraries` |
-| RootHide | `fanqiefn_3.6.1_arm64e.deb` | `/Library/MobileSubstrate/DynamicLibraries` |
+| Rootless | `fanqiefn_3.6.2_arm64.deb` | `/var/jb/Library/MobileSubstrate/DynamicLibraries` |
+| RootHide | `fanqiefn_3.6.2_arm64e.deb` | `/Library/MobileSubstrate/DynamicLibraries` |
 
 两种包均含 arm64 与 arm64e 切片；RootHide 原生构建，不能仅改 Rootless 包的 Architecture。本轮仅交付两个 DEB。
 
@@ -137,7 +141,7 @@ iOS 越狱插件，为番茄小说（com.dragon.read）提供广告与界面净�
 dpkg -i fanqiefn_*.deb
 ```
 
-## 直接下载 v3.6.1
+## 直接下载 v3.6.2
 
-- [Rootless · arm64](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.1/fanqiefn_3.6.1_arm64.deb)
-- [RootHide · arm64e](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.1/fanqiefn_3.6.1_arm64e.deb)
+- [Rootless · arm64](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.2/fanqiefn_3.6.2_arm64.deb)
+- [RootHide · arm64e](https://github.com/5hux1n/fanqiefn/releases/download/v3.6.2/fanqiefn_3.6.2_arm64e.deb)
